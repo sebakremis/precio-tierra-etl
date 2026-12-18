@@ -35,7 +35,7 @@ Archivos Excel (DIEA - MGAP)
 precio-tierra-etl/
 ├── sql/
 │   ├── 01_schema.sql              # Definición de tablas y restricciones del esquema precio_tierra
-│   ├── 02_dim_departamento.sql    # Carga de la dimensión de los 19 departamentos de Uruguay
+│   ├── 02_seed_dim.sql            # Carga de la dimensión de los 19 departamentos de Uruguay
 │   └── 03_views_analytics.sql     # Vistas analíticas (USD/ha ponderado, Cap Rate Bruto, YoY)
 ├── src/
 │   ├── config.py                  # Gestión de configuración y variables de entorno
