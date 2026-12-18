@@ -1,10 +1,19 @@
 # 🌾 Precio de la Tierra en Uruguay — ETL & Analytics Dashboard
 
-Pipeline de ingeniería de datos (*end-to-end*) y capa analítica en PostgreSQL para procesar, auditar y visualizar los datos históricos del mercado de tierras en Uruguay (compraventas y arrendamientos), publicados por **DIEA – MGAP**. 
+Pipeline de ingeniería de datos (*end-to-end*) y capa analítica en PostgreSQL para procesar, auditar y visualizar los datos históricos del mercado de tierras en Uruguay (compraventas y arrendamientos), publicados por **DIEA – MGAP**.
 
-Los datos se descargan desde el Catálogo de Datos Abiertos de Uruguay: [catalogodatos.gob.uy](catalogodatos.gob.uy).
+### 📥 Origen de los datos
 
-El proyecto transforma 7 archivos Excel heterogéneos en un esquema relacional normalizado (`precio_tierra`), aplica lógica de negocio en vistas SQL (promedios ponderados reales, **Cap Rate Bruto** implícito y variaciones interanuales) y exporta los datos listos para un dashboard interactivo en **Tableau Public**.
+Los datos se descargan buscando `serie precio de la tierra` en el Catálogo de Datos Abiertos de Uruguay: [catalogodatos.gub.uy](https://catalogodatos.gub.uy).
+
+| Compraventas | Arrendamientos |
+| :--- | :--- |
+| Por semestre, año y departamento | Por departamento |
+| Por escala de superficie y año | Por escala de precio |
+| Por escala de precio y año | Por escala de plazo |
+| | Por destino |
+
+El proyecto transforma los 7 archivos Excel heterogéneos en un esquema relacional normalizado (`precio_tierra`), aplica lógica de negocio en vistas SQL (promedios ponderados reales, **Cap Rate Bruto** implícito y variaciones interanuales) y exporta los datos listos para un dashboard interactivo en **Tableau Public**.
 
 ---
 
