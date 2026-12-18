@@ -21,7 +21,7 @@ class DatasetJob:
     include_contratos: bool = True
 
 
-# Ajustar los nombres de archivo (.xlsx) para que coincidan con la carpeta DATA_DIR
+# Ajustar los nombres de archivo (.xlsx)
 DATASETS: list[DatasetJob] = [
     # --- Tablas semestrales por departamento ---
     DatasetJob(
